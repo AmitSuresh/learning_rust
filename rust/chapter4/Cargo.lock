@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "chapter4"
+name = "ownership"
 version = "0.1.0"
