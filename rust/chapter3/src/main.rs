@@ -17,7 +17,7 @@ fn main() {
     let trunc = -5 / 3;
     let rem = -5 % 3;
     println!("{sum},{diff},{mul},{quot},{trunc},{rem}");
-
+    println!("Test22");
     let t = true;
     let f: bool = false;
     println!("{t},{f}");
@@ -30,9 +30,9 @@ fn main() {
     println!("{}, {}, {}", c, z, heart_eyed_cat);
     let mut spaces = " ";
     //spaces = spaces.len(); //This doesn't work
-    println!("spaces->{}",spaces);
+    println!("spaces->{}", spaces);
     let spaces = spaces.len();
-    println!("spaces->{}",spaces);
+    println!("spaces->{}", spaces);
     //let guess = "42".parse().expect("not a number!"); // This doesn't work either
     let guess: u32 = "42".parse().expect("not a number!");
 
@@ -77,7 +77,7 @@ fn main() {
     //Functions
     another_function(7);
     print_height("Amit", 174, "cm");
-
+    println!("{}", test_fn("waste", 3).to_string());
     //Statements and Expressions
 }
 fn another_function(x: i32) {
@@ -85,4 +85,8 @@ fn another_function(x: i32) {
 }
 fn print_height(name: &str, value: u32, label: &str) {
     println!("{name} is {value}{label} tall.");
+}
+fn test_fn(some: &str, another: i32) -> i32 {
+    println!("useless: {}", some);
+    another
 }
